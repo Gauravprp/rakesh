@@ -1,0 +1,23 @@
+{
+  "files": {
+    "main.css": "/rakesh/static/css/main.eaa1dd54.css",
+    "main.js": "/rakesh/static/js/main.bb8fc9e0.js",
+    "static/js/453.16f27726.chunk.js": "/rakesh/static/js/453.16f27726.chunk.js",
+    "static/media/spaceship-orbits-dark-galaxy-glowing-blue-comet-generated-by-ai.jpg": "/rakesh/static/media/spaceship-orbits-dark-galaxy-glowing-blue-comet-generated-by-ai.e865aad312e9f209a8e9.jpg",
+    "static/media/mars.png": "/rakesh/static/media/mars.1df62d60977bcf5365fb.png",
+    "static/media/space.jpg": "/rakesh/static/media/space.469796f79ece4d89e354.jpg",
+    "static/media/earth.png": "/rakesh/static/media/earth.b4edce4fecd616fbdddd.png",
+    "static/media/jupiter.png": "/rakesh/static/media/jupiter.1d78ce4a71c19b929f8d.png",
+    "static/media/uranus.png": "/rakesh/static/media/uranus.c28348993c7f7aba511a.png",
+    "static/media/mercury.png": "/rakesh/static/media/mercury.0c2feb55ca6e39375e6c.png",
+    "static/media/milky.jpg": "/rakesh/static/media/milky.d60e36cfe5221e8d6eaf.jpg",
+    "index.html": "/rakesh/index.html",
+    "main.eaa1dd54.css.map": "/rakesh/static/css/main.eaa1dd54.css.map",
+    "main.bb8fc9e0.js.map": "/rakesh/static/js/main.bb8fc9e0.js.map",
+    "453.16f27726.chunk.js.map": "/rakesh/static/js/453.16f27726.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.eaa1dd54.css",
+    "static/js/main.bb8fc9e0.js"
+  ]
+}
